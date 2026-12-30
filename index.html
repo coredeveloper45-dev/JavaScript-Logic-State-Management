@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskFlow | To-Do List</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<main class="app">
+<header><a class="brand" href="#"><span>✓</span> TaskFlow</a><time id="todayLabel"></time></header>
+<section class="intro"><p class="eyebrow">YOUR PERSONAL TASK SPACE</p><h1>Make room for<br><em>what matters.</em></h1><p class="subtitle">Plan your day, track your progress, and get things done one task at a time.</p></section>
+<section class="panel">
+<form id="taskForm"><label class="sr-only" for="taskInput">Enter a task</label><input id="taskInput" maxlength="120" placeholder="What needs to get done?" required><button class="primary">＋ Add task</button></form>
+<div class="summary"><div><h2>My tasks</h2><p id="taskSummary">0 tasks to focus on</p></div><div class="progress"><div><i id="progressFill"></i></div><small id="progressText">0% complete</small></div></div>
+<nav class="toolbar" aria-label="Task filters"><div class="filters"><button type="button" data-filter="all" class="selected">All <b id="allCount">0</b></button><button type="button" data-filter="active">Active <b id="activeCount">0</b></button><button type="button" data-filter="completed">Completed <b id="completedCount">0</b></button></div><button type="button" id="clearCompleted" class="clear">Clear completed</button></nav>
+<ul id="taskList" aria-live="polite"></ul>
+<div id="emptyState" class="empty"><span>✦</span><h3>Nothing on your list yet</h3><p>Add a task above and it will show up here.</p></div>
+<p id="statusMessage" class="status" role="status"></p>
+</section><footer>Small steps add up. Keep going.</footer>
+</main>
+<dialog id="editDialog"><form id="editForm"><h2>Edit task</h2><label for="editInput">Task description</label><input id="editInput" maxlength="120" required><div class="dialog-actions"><button type="button" id="cancelEdit" class="secondary">Cancel</button><button class="primary">Save changes</button></div></form></dialog>
+</body></html>
